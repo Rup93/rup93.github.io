@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RUP CHAKRABORTY — Filmmaker · Bengali Dubbing Artist · Video Editor</title>
+  <meta name="description" content="Rup Chakraborty — Independent Filmmaker with roots in stage theatre, also working professionally as a Bengali Dubbing Artist and Video Editor.">
+  <script>
+    try {
+      if (sessionStorage.getItem('rup_slate_seen') === '1') {
+        document.documentElement.classList.add('slate-seen');
+      }
+    } catch (e) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 35mm Clapperboard Intro Overlay (Plays once per session) -->
+  <div id="slate-overlay" class="slate-overlay" role="dialog" aria-label="35mm Film Slate Intro">
+    <div class="slate-flash" aria-hidden="true"></div>
+
+    <div class="slate-board">
+      <div class="clap-top" aria-hidden="true"></div>
+      <div class="clap-base" aria-hidden="true"></div>
+
+      <div class="slate-plate">
+        <div class="slate-prod">
+          <div>
+            <span class="s-label">Production</span>
+            <strong>Rup Chakraborty</strong>
+          </div>
+          <span class="slate-sync-mark">
+            <span class="rec-dot" aria-hidden="true"></span>
+            24 FPS
+          </span>
+        </div>
+
+        <div class="slate-grid">
+          <div class="slate-cell">
+            <span>Roll</span>
+            <strong>01</strong>
+          </div>
+          <div class="slate-cell">
+            <span>Scene</span>
+            <strong>01A</strong>
+          </div>
+          <div class="slate-cell">
+            <span>Take</span>
+            <strong>01</strong>
+          </div>
+        </div>
+
+        <div class="slate-meta">
+          <span>Dir. R. Chakraborty</span>
+          <span>35mm · Kolkata</span>
+        </div>
+      </div>
+    </div>
+
+    <button type="button" class="slate-skip">Click anywhere to skip</button>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap nav-bar">
+      <a href="index.html" class="brand">
+        <span class="rec-dot" aria-hidden="true"></span>
+        RUP CHAKRABORTY
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="filmography.html">Filmography</a></li>
+        <li><a href="dubbing.html">Dubbing</a></li>
+        <li><a href="editing.html">Video Editing</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="timecode-readout" aria-hidden="true">
+        <span class="tc-label">TC</span>
+        <span id="live-tc">01:00:00:00</span>
+      </div>
+
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / Viewfinder Intro -->
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-top-meta">
+          <span>Kolkata, IN — 22.5726° N</span>
+          <span>Filmmaker · Editor · Dubber · Actor</span>
+          <span>Portfolio &amp; Collaborations</span>
+        </div>
+
+        <div class="hero-layout">
+          <div class="hero-copy">
+            <h1 class="hero-title">
+              RUP
+              <span class="surname">Chakraborty</span>
+            </h1>
+
+            <div class="craft-strip">
+              <span><i>01</i> Filmmaker</span>
+              <span><i>02</i> Dubbing Artist</span>
+              <span><i>03</i> Video Editor</span>
+              <span><i>04</i> Actor</span>
+            </div>
+
+            <p class="hero-pitch">
+              My storytelling started on the <strong>proscenium stage</strong> learning blocking, live presence, and performance from the inside out. Today, I channel that discipline into becoming a <strong>filmmaker</strong>, writing and directing stark, character-driven independent cinema in Kolkata.
+            </p>
+            <p class="hero-pitch">
+              Professionally, I also work as a <strong>Bengali voice &amp; dubbing artist</strong> (active since 2013 across OTT series, films, and animation) and a freelance <strong>video editor</strong> cutting across narrative, motion, and commercial formats.
+            </p>
+
+            <div class="btn-row">
+              <a href="filmography.html" class="btn btn-solid">Filmography</a>
+              <a href="dubbing.html" class="btn btn-ghost">Dubbing</a>
+              <a href="editing.html" class="btn btn-ghost">Editing</a>
+            </div>
+          </div>
+
+          <div class="viewfinder">
+            <span class="vf-corner vf-tl"></span>
+            <span class="vf-corner vf-tr"></span>
+            <span class="vf-corner vf-bl"></span>
+            <span class="vf-corner vf-br"></span>
+
+            <div class="portrait-box">
+              <img src="assets/rup-portrait.jpeg" alt="Portrait of Rup Chakraborty">
+            </div>
+
+            <div class="vf-hud">
+              <span class="live-tag"><span class="rec-dot"></span> DIRECTOR</span>
+              <span>24 FPS · KOLKATA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Section: Latest Short Film (Lukochuri) + Open Call -->
+    <section class="section premiere-section">
+      <div class="wrap">
+        <div class="premiere-head reveal">
+          <div>
+            <span class="mono-tag">Now Screening // Latest Direction</span>
+            <h2 class="display-heading" style="margin-top: 14px;">
+              Latest <em>Short Film</em>
+            </h2>
+          </div>
+          <span class="premiere-meta">Written, Directed &amp; Edited by Rup Chakraborty</span>
+        </div>
+
+        <div class="screening-stage reveal">
+          <div class="screening-embed">
+            <iframe
+              src="https://www.youtube.com/embed/0hyKYZMYKH0"
+              title="Lukochuri | Short Film | Rup Chakraborty"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+
+        <div class="premiere-footer reveal">
+          <div class="premiere-logline">
+            <h3>Lukochuri</h3>
+            <p>
+              A nostalgia-driven short film about returning for teenage love amidst the chaos of life.
+            </p>
+            <div class="credit-stamp" style="margin-top: 0; margin-bottom: 18px;">
+              <span>Credit //</span> Written, Directed &amp; Edited by Rup Chakraborty
+            </div>
+            <div class="film-credits-mini">
+              <span>Banner: <strong>Speak-In-Shots Studios</strong></span>
+              <span>Runtime: <strong>16 min</strong></span>
+              <span>Year: <strong>2026</strong></span>
+            </div>
+          </div>
+
+          <div class="btn-row" style="justify-content: flex-start;">
+            <a href="https://www.youtube.com/watch?v=0hyKYZMYKH0" target="_blank" rel="noopener" class="btn btn-solid">
+              Watch on YouTube ↗
+            </a>
+            <a href="filmography.html" class="btn btn-ghost">
+              Full Filmography
+            </a>
+          </div>
+        </div>
+
+        <!-- Open Casting & Filmmaker Collaboration Notice -->
+        <div class="collab-notice reveal">
+          <div>
+            <span class="mono-tag">Open Call // Upcoming February 2027 Film</span>
+            <h3>Looking for <em>actors, actresses &amp; fellow filmmakers</em> to build the next film.</h3>
+            <p>
+              I am currently putting together cast and crew in Kolkata for an upcoming short film slated for February 2027. If you act, shoot, write, record sound, or want to make honest independent cinema together—reach out directly.
+            </p>
+            <div class="collab-tags">
+              <span class="collab-tag">Actors &amp; Actresses</span>
+              <span class="collab-tag">Cinematographers</span>
+              <span class="collab-tag">Sound Designers</span>
+              <span class="collab-tag">Indie Filmmakers</span>
+            </div>
+          </div>
+
+          <div class="collab-action">
+            <span>Direct Line for Collaborators</span>
+            <a href="#contact" class="btn btn-solid">Reach Out Directly →</a>
+            <a href="filmography.html#collaborate" class="btn btn-ghost">See Roles Needed</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Three Rooms Index -->
+    <section class="section">
+      <div class="wrap">
+        <div class="index-intro reveal">
+          <div>
+            <span class="mono-tag">Selected Works</span>
+            <h2 class="display-heading" style="margin-top: 14px;">
+              Cinema at the core.<br><em>Craft in every room.</em>
+            </h2>
+          </div>
+          <p>
+            Stage theatre gave me an instinct for actors; dubbing trained my ear for rhythm; editing taught me how a scene breathes. Every room feeds the next film.
+          </p>
+        </div>
+
+        <div class="reel-index">
+          <a href="filmography.html" class="index-row reveal">
+            <span class="index-num">01 //</span>
+            <span class="index-name">Filmography</span>
+            <p class="index-desc">
+              Directed short films, upcoming February 2027 production, acting credits in Instagram micro-dramas, and open collaborator calls.
+            </p>
+            <span class="index-arrow">View Credits →</span>
+          </a>
+
+          <a href="dubbing.html" class="index-row reveal">
+            <span class="index-num">02 //</span>
+            <span class="index-name">Bengali Dubbing</span>
+            <p class="index-desc">
+              Synced audiovisual clips, studio audio reels, and credits dubbing films, animation, and OTT series into Bengali since 2013.
+            </p>
+            <span class="index-arrow">Enter Booth →</span>
+          </a>
+
+          <a href="editing.html" class="index-row reveal">
+            <span class="index-num">03 //</span>
+            <span class="index-name">Video Editing</span>
+            <p class="index-desc">
+              Five editing niches backed by retention &amp; reach stats—crafted in Premiere Pro and After Effects.
+            </p>
+            <span class="index-arrow">Enter Timeline →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Direct Contact Section (NO FORM) -->
+    <section id="contact" class="section">
+      <div class="wrap">
+        <div class="contact-intro reveal">
+          <div>
+            <span class="mono-tag">Call Sheet // Direct Contact</span>
+            <h2 class="display-heading" style="margin-top: 14px;">
+              No forms.<br><em>Reach me directly.</em>
+            </h2>
+          </div>
+          <p>
+            For film collaborations, casting, Bengali dubbing bookings, or freelance video editing—mail, call, or drop a message on socials.
+          </p>
+        </div>
+
+        <div class="contact-board reveal">
+          <div class="contact-strip">
+            <span class="contact-label">Email</span>
+            <a href="mailto:therupchakraborty@gmail.com" class="contact-big">therupchakraborty@gmail.com</a>
+            <div class="contact-actions">
+              <button type="button" class="copy-pill" data-copy="therupchakraborty@gmail.com">Copy Mail</button>
+            </div>
+          </div>
+
+          <div class="contact-strip">
+            <span class="contact-label">Phone / WhatsApp</span>
+            <a href="tel:+918910747391" class="contact-big">+91 8910747391</a>
+            <div class="contact-actions">
+              <button type="button" class="copy-pill" data-copy="8910747391">Copy Number</button>
+            </div>
+          </div>
+
+          <div class="contact-strip">
+            <span class="contact-label">Social Handles</span>
+            <div class="social-grid">
+              <a href="https://www.instagram.com/therupchakraborty/" target="_blank" rel="noopener" class="social-link">Instagram ↗</a>
+            </div>
+            <div class="contact-actions">
+              <span class="mono-tag" style="color: var(--ink-faint);">Kolkata, IN</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <span>© 2026 Rup Chakraborty</span>
+      <div class="footer-right">
+        <button type="button" id="replay-slate" class="replay-slate-btn">Replay Slate</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
